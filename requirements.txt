@@ -1,0 +1,8 @@
+# SmartMoney - Python Requirements
+# Note: SmartMoney is designed with zero mandatory external dependencies to run out-of-the-box
+# using Python standard library. Install the optional packages below for MySQL connectivity and Flask mode.
+
+pymysql>=1.1.0
+cryptography>=41.0.0
+flask>=3.0.0
+requests>=2.31.0
